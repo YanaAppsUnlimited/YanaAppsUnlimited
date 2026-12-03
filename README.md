@@ -1,6 +1,6 @@
 # Hi, I'm Ayana Taylor 👋
 
-IT professional based in Stafford, VA — Systems Administration and data center operations background (AWS, government contracting), CompTIA Security+.
+IT professional based in Stafford, VA — Systems Administration and data center operations background (AWS, government contracting), active CompTIA Security+ certification.
 
 I build practical apps for veterans, families, and learners.
 
