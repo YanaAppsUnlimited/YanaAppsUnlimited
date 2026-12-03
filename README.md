@@ -7,7 +7,7 @@ I build practical apps for veterans, families, and learners.
 ## Featured projects
 
 - **[Road to 100](https://github.com/YanaAppsUnlimited/Road-to-100)** — VA combined disability rating & compensation tracker (Vite, Capacitor, Supabase, Netlify). Live: https://roadto100vet.netlify.app
-- **[Security+ Roadmap](https://github.com/YanaAppsUnlimited/Security-Plus-Roadmap)** — interactive SY0-701 study site with lessons, flashcards, practice questions, and PBQs. Live: https://securityplus-roadmap.netlify.app
+- **[Security+ Roadmap](https://github.com/YanaAppsUnlimited/Security-Plus-Roadmap)** — interactive SY0-701 study site with lessons, flashcards, practice questions, and PBQs. Live: https://trek2tech.com
 
 ## Currently
 
